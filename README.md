@@ -15,28 +15,7 @@
 
 ---
 
-### ⚡ Tech Stack
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=go,rust,python,kubernetes,aws,gcp,postgres,redis&theme=dark" />
-
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/Helm-18181B?style=flat-square&logo=helm&logoColor=0F1689" />
-  <img src="https://img.shields.io/badge/Argo_CD-18181B?style=flat-square&logo=argo&logoColor=EF7B4D" />
-  <img src="https://img.shields.io/badge/Pulumi-18181B?style=flat-square&logo=pulumi&logoColor=8A3391" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-18181B?style=flat-square&logo=opentelemetry&logoColor=F5A800" />
-
-</div>
-
-### ⌘ Languages on GitHub
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harishSudalaimani&theme=github_dark" alt="GitHub Languages" />
-</div>
-
-### 🚀 Currently Building
+### Currently Building
 
 <div align="center">
 
